@@ -63,5 +63,5 @@ def main():
             break
         else:
             print("Choix invalide. Veuillez choisir 1, 2, 3 ou 0.")
-        if __name__ == "__main__":
+if __name__ == "__main__":
             main()
